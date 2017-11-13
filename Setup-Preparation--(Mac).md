@@ -1,3 +1,14 @@
+# Setup preparation
+
+#### Checklist of necessary tools:
+* Android SDK
+* Java JDK
+* Homebrew
+* Android ADB (Follow [this instruction](https://stackoverflow.com/questions/31374085/installing-adb-on-mac-os-x))
+* MySQL
+
+
+## Details
 1. Install Android SDK 
 
     https://developer.android.com/studio/index.html 
