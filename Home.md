@@ -1,4 +1,6 @@
-## What we are going to use:
+
+
+### What we are going to use:
 
 * [Ionic](http://ionicframework.com/)
 * MySQL
