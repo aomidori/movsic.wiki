@@ -1,1 +1,8 @@
-Welcome to the movsic wiki!
+## What we are going to use:
+
+* [Ionic](http://ionicframework.com/)
+* MySQL
+
+
+## Table of Contents
+[Set up preparation](https://github.com/AOMIDORI/movsic/wiki/Setup-Preparation--(Mac))
