@@ -7,5 +7,5 @@
 
 
 ## Table of Contents
-[Set up preparation](https://github.com/AOMIDORI/movsic/wiki/Setup-Preparation--(Mac))
-[Data Base](https://github.com/AOMIDORI/movsic/wiki/Database)
+1. [Set up preparation](https://github.com/AOMIDORI/movsic/wiki/Setup-Preparation--(Mac))
+2. [Data Base](https://github.com/AOMIDORI/movsic/wiki/Database)
