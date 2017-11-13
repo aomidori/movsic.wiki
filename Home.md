@@ -3,7 +3,8 @@
 ### What we are going to use:
 
 * [Ionic](http://ionicframework.com/)
-* Firebase
+* WebSQL
+* Firebase?
 
 
 ## Table of Contents
