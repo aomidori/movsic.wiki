@@ -6,6 +6,7 @@
 * Homebrew
 * Android ADB (Follow [this instruction](https://stackoverflow.com/questions/31374085/installing-adb-on-mac-os-x))
 * MySQL
+* Ionic
 
 
 ## Details
