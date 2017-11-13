@@ -5,4 +5,4 @@
 
 
 ## Table of Contents
-Set up instruction
+[Set up preparation](https://github.com/AOMIDORI/movsic/wiki/Setup-Preparation--(Mac))
